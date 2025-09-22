@@ -1,0 +1,15 @@
+/* Custom Swagger UI Styling */
+.swagger-ui .topbar {
+    background-color: #1a73e8;
+    color: white;
+}
+.swagger-ui .info .title {
+    color: #1a73e8;
+    font-size: 24px;
+}
+.swagger-ui .scheme-container {
+    background-color: #f5f5f5;
+}
+.swagger-ui .opblock-summary {
+    border-left: 5px solid #1a73e8;
+}

@@ -1,0 +1,11 @@
+spring:
+  messages:
+    basename: classpath:messages/messages
+  web:
+    locale-resolver: accept-header
+    locale: ko
+  web-resources:
+    static-locations: classpath:/static/,classpath:/public/
+springdoc:
+  swagger-ui:
+    css: /custom-swagger.css
